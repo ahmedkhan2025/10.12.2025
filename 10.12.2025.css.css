@@ -1,0 +1,51 @@
+body{
+    background-color: grey;
+}
+.fdiv{
+    background-color: rgb(194, 120, 120);
+    width: 500px;
+    height: 500px;
+    margin: auto;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+}
+.fi{
+    margin-left: 160px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 150px;
+    background-color: rgb(255, 255, 255);
+}
+.btn1{
+    padding-left: 52px;
+    padding-right: 52px;
+    margin-top: 25px;
+    margin-left: 160px;
+    border-radius: 10px;
+    background-color: lightgreen;
+    color: black;
+
+}
+h3{
+    margin-left: 160px;
+    text-transform: uppercase;
+    padding-top: 30px;
+}
+.btn2{
+    
+    margin-left: 190px;
+    width: 65px;
+    background-color: grey;
+    color: white;
+    border-radius: 5px;
+}
+.btn3{
+    width: 75px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
